@@ -1,0 +1,8 @@
+{
+  "name": "DMX Labz Organization Workflow",
+  "description": "DMX Labz Organization NodeJS Init CI starter workflow.",
+  "iconName": "octicon rocket",
+  "categories": [
+    "NPM Config"
+  ]
+}
